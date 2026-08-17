@@ -1,0 +1,1 @@
+{"scripts":{"dev":"python3 -m http.server 5173","build":"node --check src/main.js && node -e \"require('fs').accessSync('index.html');require('fs').accessSync('src/styles.css')\""},"dependencies":{},"devDependencies":{}}
